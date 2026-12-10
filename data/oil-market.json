@@ -1,10 +1,10 @@
 {
-  "brent_display": "$98.28/bbl",
-  "wti_display": "$86.72/bbl",
-  "cushing_display": "25.023M bbl",
-  "brent_period": "2026-12-01",
-  "wti_period": "2026-12-01",
-  "cushing_period": "2026-11-27",
+  "brent_display": "$101.36/bbl",
+  "wti_display": "$84.21/bbl",
+  "cushing_display": "24.491M bbl",
+  "brent_period": "2026-12-08",
+  "wti_period": "2026-12-08",
+  "cushing_period": "2026-12-04",
   "source": "U.S. Energy Information Administration",
-  "generated_at": "2026-12-09T08:16:44+00:00"
+  "generated_at": "2026-12-10T11:50:27+00:00"
 }
